@@ -297,3 +297,33 @@ footer {
 html {
     scroll-padding-top: 10rem;
 }
+/* Estilos da analise de receitas */
+.analise-receita {
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.rapida {
+    background-color: #e2f1df;
+    color: #326b38;
+}
+
+.media {
+    background-color: #fff0cc;
+    color: #8a651c;
+}
+
+.demorada {
+    background-color: #f9dfdc;
+    color: #923b30;
+}
+
+.resumo-receitas {
+    padding: 1rem;
+    background-color: var(--cor-fundo);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    font-weight: bold;
+}
