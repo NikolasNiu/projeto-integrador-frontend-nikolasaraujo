@@ -23,7 +23,8 @@ const listaReceitas = [
     { nome: "Suco de laranja", tempo: 5, categoria: "Bebida" }
 ];
 
-const entradaTempo = prompt("Qual o tempo máximo de preparo em minutos?");
+function consultarTempo() {
+    const entradaTempo = prompt("Qual o tempo máximo de preparo em minutos?");
 
 const tempoMaximo = Number(entradaTempo);
 
@@ -146,3 +147,8 @@ Tempo total: 140 minutos.
 Tempo médio: 28 minutos.
 Receitas dentro do limite: 3.
 */
+}
+
+const botaoConsultarTempo = document.querySelector("#consultar-tempo");
+
+botaoConsultarTempo.addEventListener("click", consultarTempo);

@@ -327,3 +327,120 @@ html {
     border-radius: 8px;
     font-weight: bold;
 }
+/* Lista interativa de receitas */
+#lista-interativa {
+    list-style: none;
+    padding: 0;
+}
+
+.item-interativo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    background-color: var(--cor-fundo);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+}
+
+.item-interativo.favorita {
+    background-color: #fff0cc;
+    border-color: #c79522;
+}
+
+#filtro-favoritas[aria-pressed="true"] {
+    background-color: #326b38;
+    color: white;
+}
+
+#resumo-interativo {
+    font-weight: bold;
+    padding: 1rem;
+    background-color: var(--cor-fundo);
+    border-radius: 8px;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #2864c7;
+    outline-offset: 3px;
+}
+/* Estrelas de favoritos */
+.estrela-favorita {
+    background: transparent;
+    color: #795548;
+    font-size: 2rem;
+    padding: 0.25rem 0.75rem;
+    transition: transform 0.2s ease;
+}
+
+.estrela-favorita:hover {
+    background: transparent;
+    color: #d4a017;
+    transform: scale(1.2);
+}
+
+.estrela-favorita[aria-pressed="true"] {
+    color: #d4a017;
+}
+/* Centralizacao da imagem e do video */
+img[src="assets/images/bolo.jpg"],
+video {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    margin: 1.5rem auto;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Aparencia do cabecalho */
+#cabecalho-principal {
+    background: linear-gradient(135deg, #422117, #925437);
+    padding: 4rem 1.5rem;
+    text-align: center;
+    border-bottom: 3px solid #e6bb8d;
+}
+
+#cabecalho-principal::before {
+    content: "✦ SABORES QUE INSPIRAM ✦";
+    display: block;
+    color: #e6bb8d;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+}
+
+#cabecalho-principal h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 1rem 0;
+}
+
+#cabecalho-principal p {
+    color: #f2dcc6;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 1rem auto;
+}
+
+#cabecalho-principal::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #e6bb8d;
+    margin: 1.5rem auto 0;
+    border-radius: 5px;
+}
+img[src="assets/images/bolo.jpg"] {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    margin: 1.5rem auto;
+    border-radius: 16px;
+}
