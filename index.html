@@ -18,11 +18,31 @@
 <!-- O SVG permaneceu nitido ao redimensionar a janela do navegador. -->
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 200 150"
-     width="150"
+     viewBox="0 0 120 120"
+     width="120"
      role="img"
-     aria-label="Ilustração de um bolo de chocolate">
+     aria-label="Chapéu de chef">
 
+    <circle cx="60" cy="60" r="55"
+            fill="none"
+            stroke="#e6bb8d"
+            stroke-width="1.5"/>
+
+    <g fill="none"
+       stroke="#f5d6ad"
+       stroke-width="3"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+        <path d="M39 72 V55 C20 49 28 26 44 31
+                 C48 13 72 13 76 31
+                 C92 26 100 49 81 55 V72 Z"/>
+
+        <path d="M39 64 H81 M52 43 V57 M68 43 V57"/>
+        <path d="M42 84 H78"/>
+    </g>
+</svg>
+     
     <rect x="40" y="65" width="120" height="65"
           rx="8" fill="#925437"/>
 
@@ -232,6 +252,41 @@
 <section class="card">
     <h2>Análise das receitas</h2>
     <div id="resultado"></div>
+</section>
+<section class="card">
+    <h2>Minhas receitas</h2>
+
+    <label for="busca-receitas">Pesquisar receita:</label>
+    <input type="search" id="busca-receitas"
+           placeholder="Digite o nome da receita">
+
+    <button type="button" id="filtro-favoritas"
+            class="botao" aria-pressed="false">
+        Mostrar apenas favoritas
+    </button>
+
+    <ul id="lista-interativa"></ul>
+
+    <form id="form-nova-receita">
+        <label for="nova-receita">Nova receita:</label>
+        <input type="text" id="nova-receita" required>
+
+        <button type="submit" class="botao">
+            Adicionar receita
+        </button>
+    </form>
+
+    <p id="resumo-interativo" aria-live="polite"></p>
+</section>
+<section class="card">
+    <h2>Consulte o tempo de preparo</h2>
+
+    <p>Descubra quais receitas você pode preparar
+    dentro do tempo disponível.</p>
+
+    <button type="button" id="consultar-tempo" class="botao">
+        Consultar tempo de preparo
+    </button>
 </section>
 
     </main>
