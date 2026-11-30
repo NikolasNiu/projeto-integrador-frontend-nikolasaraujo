@@ -1,3 +1,6 @@
+/* A unidade rem permite respeitar as preferencias
+de tamanho de fonte do usuario. */
+
 :root {
     --cor-fundo: #fff8ef;
     --cor-primaria: #613322;
@@ -416,7 +419,7 @@ video {
 
 #cabecalho-principal h1 {
     font-family: Georgia, serif;
-    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-size: 2.5rem;
     margin: 1rem 0;
 }
 

@@ -18,7 +18,7 @@ O objetivo é oferecer uma experiência organizada, acessível e responsiva, apl
 
 ### Versão desktop
 
-![Versão desktop](assets/images/desktop.webp)
+![Versão desktop](assets/images/desktop.png)
 
 ### Versão mobile
 
